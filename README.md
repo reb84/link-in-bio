@@ -4,10 +4,10 @@ A collection of personal link-in-bio pages: mostly the same content, different v
 
 ## Themes
 
-| # | Name | Description |
-|---|------|-------------|
-| 01 | Elegant | Minimal, serif, lots of breathing room |
-| 02 | Bubbly | Pastel gradients, bouncy animations |
+| # | Name | Description | Demo |
+|---|------|-------------| --- |
+| 01 | Elegant | Minimal, serif, lots of breathing room | [link](https://reb84.github.io/link-in-bio/01-elegant/) |
+| 02 | Bubbly | Pastel gradients, bouncy animations | [link](https://reb84.github.io/link-in-bio/02-bubbly/) |
 
 
 ## Notes
